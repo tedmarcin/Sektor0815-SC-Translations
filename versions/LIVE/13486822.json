@@ -2,42 +2,42 @@
   "schema": 2,
   "channel": "LIVE",
   "build": "13486822",
-  "version": "20261230081348967",
+  "version": "20261230084138960",
   "files": {
     "pl": {
-      "sha256": "e8e434c4a364c6f754e2be131150ed13ee9b4c4cc7bcb282a3c20991e19f6850",
-      "size": 8035557,
+      "sha256": "ceec2b5cbd3ddd565128eaad667ce98d763fe627d0d4391d31d31ed2b0604ed7",
+      "size": 8060547,
       "baseSha256": "ece437fd99247f436cba703997eb83052e5cb7d98bc62871f5749b2f3a51cc19",
-      "mergedSha256": "6bde30ff0040f703b2794c4d64a7e0c74261b22144206e52268d960e9e396614",
+      "mergedSha256": "3fe93aaac660bc84668d2b6e687efb6889375e9d4cce8f5d3e761d130893f82c",
       "zip": {
-        "name": "sektor-live-13486822-pl-20261230081348967.zip",
-        "size": 2005166,
-        "sha256": "91b6eaaf829d27099e4ad55a18f8c1cb3cd3a9de2298f652969354baf04e165f"
+        "name": "sektor-live-13486822-pl-20261230084138960.zip",
+        "size": 2010155,
+        "sha256": "05b3f909ccec435d16427026f6b586a7b4508c68c3073a5c020c085edee04165"
       },
       "texts": {
-        "own": 50127,
+        "own": 50188,
         "reference": 0,
         "original": 0,
         "generated": 1
       },
-      "languageVersion": "PL-E4A8506A29",
+      "languageVersion": "PL-DA4B84D4AD",
       "coverage": {
         "eligible": 91565,
-        "own": 50113,
+        "own": 50174,
         "reference": 0,
         "percent": 54.7,
         "ownPercent": 54.7
       }
     },
     "de": {
-      "sha256": "8a4a3f6a9b82bac8db41c3417ccaae0618df55b6a4d411bbd81d8408b95e4df5",
-      "size": 21645,
+      "sha256": "104bf43c0d0c1134b2fa3614d9b45f0108917e72745eeb98952f34d6d306d0be",
+      "size": 21624,
       "baseSha256": "ece437fd99247f436cba703997eb83052e5cb7d98bc62871f5749b2f3a51cc19",
-      "mergedSha256": "32ace13827b292cf0b8f84195d33b08a9d87a4c0cbb206e4f8d69522511400c3",
+      "mergedSha256": "996e66491903451d7bee92bdeaad7f84a8a8a3ed6db29561c4302b000a213aa8",
       "zip": {
-        "name": "sektor-live-13486822-de-20261230081348967.zip",
-        "size": 7775,
-        "sha256": "0adf3b425bd9f8dd570a060cf6ecf46bd3e133a89f5a432607ca6973bdd6260b"
+        "name": "sektor-live-13486822-de-20261230084138960.zip",
+        "size": 7764,
+        "sha256": "baed519b041a0c54c8b25343fc2542c243e272b7c00e345c5ca8475d1bbed4d5"
       },
       "texts": {
         "own": 355,
