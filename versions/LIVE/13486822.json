@@ -2,17 +2,17 @@
   "schema": 2,
   "channel": "LIVE",
   "build": "13486822",
-  "version": "20270101192149981",
+  "version": "20270101222412544",
   "files": {
     "pl": {
-      "sha256": "2db8356a979533aa00a2080ad444a73c3757d2da0f9f13610f510b590db99635",
-      "size": 11309337,
+      "sha256": "ebd103b6cf6be7dd207c8a8db56941e1f028c46527785170615100df7a8ddb11",
+      "size": 11309442,
       "baseSha256": "ece437fd99247f436cba703997eb83052e5cb7d98bc62871f5749b2f3a51cc19",
-      "mergedSha256": "02412b7db7b4e2f2cff60dc8340e93d38bb6a448236915e2180ceec24a2fc300",
+      "mergedSha256": "1aa37420052014f479e948726f7a8ed4708b56c2dd5e78e224a509237c697910",
       "zip": {
-        "name": "sektor-live-13486822-pl-20270101192149981.zip",
-        "size": 2656469,
-        "sha256": "1a2530f497560559620be0575830968ccf9f1dfd970bff80d319e1b0c34fc354"
+        "name": "sektor-live-13486822-pl-20270101222412544.zip",
+        "size": 2658933,
+        "sha256": "25c5e879ba051bb112f1a17d1d12026114f039f477663aead2210d5e74dc51d7"
       },
       "texts": {
         "own": 73928,
@@ -20,7 +20,7 @@
         "original": 0,
         "generated": 1
       },
-      "languageVersion": "PL-4B695A3825",
+      "languageVersion": "PL-A104B0BC73",
       "coverage": {
         "eligible": 90032,
         "own": 90032,
@@ -30,14 +30,14 @@
       }
     },
     "de": {
-      "sha256": "7821e45ae88004a9cfc8976bf76621873e4ed2ec4322c3ccb726b3352288e615",
+      "sha256": "ca94aaf07bf8440a626c09bde74b6cbe3ca0da8854def3979df1d0285e6b6f0f",
       "size": 174163,
       "baseSha256": "ece437fd99247f436cba703997eb83052e5cb7d98bc62871f5749b2f3a51cc19",
       "mergedSha256": "8d903a62ace27f3d93bbd499a65ba8ea737f4bf0caff625dee3962312ed4b87a",
       "zip": {
-        "name": "sektor-live-13486822-de-20270101192149981.zip",
-        "size": 36527,
-        "sha256": "86edd414196a40fba98ee92458c3db1704a3c8cc59674c967a39ee62a278dd33"
+        "name": "sektor-live-13486822-de-20270101222412544.zip",
+        "size": 36529,
+        "sha256": "214460d631d95c36024a545f8c8ec038f44d922b8a900be84e00d9bb7feb5e7d"
       },
       "texts": {
         "own": 1076,
