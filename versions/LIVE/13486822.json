@@ -2,25 +2,25 @@
   "schema": 2,
   "channel": "LIVE",
   "build": "13486822",
-  "version": "20261231194614323",
+  "version": "20270101103255303",
   "files": {
     "pl": {
-      "sha256": "1a12c19e3c78283522c661ff897cfbe83ffa12128de418f56b411c59233dc34c",
-      "size": 11309933,
+      "sha256": "4005032921ae84faf902e255b96f8de3e6ecd72f943203f9186826042b6cad47",
+      "size": 11309665,
       "baseSha256": "ece437fd99247f436cba703997eb83052e5cb7d98bc62871f5749b2f3a51cc19",
-      "mergedSha256": "2d12664c470f8da4eda9c90060829911df2b5ac146edc2f54aeec9638911022f",
+      "mergedSha256": "fd3a2b946291fbf2b21d9e301c11aa833942994821f06f6c74ea38e54dbc134c",
       "zip": {
-        "name": "sektor-live-13486822-pl-20261231194614323.zip",
-        "size": 2656537,
-        "sha256": "ce57cc115af512a101bf27ba581dd9e001bd63ee0d76a3db54bc313738fc07a1"
+        "name": "sektor-live-13486822-pl-20270101103255303.zip",
+        "size": 2656529,
+        "sha256": "e7e9003cae39b74a10fc0d598be1f15563623b43e0ee610704cacba5059dc81b"
       },
       "texts": {
-        "own": 73935,
+        "own": 73930,
         "reference": 0,
         "original": 0,
         "generated": 1
       },
-      "languageVersion": "PL-BC7362D864",
+      "languageVersion": "PL-41357A3FBC",
       "coverage": {
         "eligible": 90032,
         "own": 90032,
@@ -30,28 +30,28 @@
       }
     },
     "de": {
-      "sha256": "04a94d2b21707f546d32b112ace7822bce7e3b9f150cdd90b9566ad441e80993",
-      "size": 21620,
+      "sha256": "b2534c71be59f3272d26b1a8e1cd82aeb9bb6f25dd409a58439d571d314936bf",
+      "size": 22618,
       "baseSha256": "ece437fd99247f436cba703997eb83052e5cb7d98bc62871f5749b2f3a51cc19",
-      "mergedSha256": "d186027eb2ba2ebbe261f6d38d148f87dee23be0e922d9f23ca4e3b2a14a52bb",
+      "mergedSha256": "92bcb89488479007f78637b5cae989688a8b7098f636853a5ffb5f29a4450ba9",
       "zip": {
-        "name": "sektor-live-13486822-de-20261231194614323.zip",
-        "size": 7757,
-        "sha256": "1e07f103977e9692319c218178d2e73f416710ae21992511e4e90315d9599a76"
+        "name": "sektor-live-13486822-de-20270101103255303.zip",
+        "size": 8145,
+        "sha256": "ca9bd8ffdaba302a90526ee6c24ed2fafc8e871a3ed7474f6c4d6d05d93e6863"
       },
       "texts": {
-        "own": 355,
+        "own": 369,
         "reference": 0,
         "original": 0,
         "generated": 1
       },
-      "languageVersion": "DE-791808DB3E",
+      "languageVersion": "DE-2E3CB559ED",
       "coverage": {
         "eligible": 90032,
-        "own": 359,
+        "own": 373,
         "reference": 0,
-        "percent": 0.3,
-        "ownPercent": 0.3
+        "percent": 0.4,
+        "ownPercent": 0.4
       }
     }
   }
